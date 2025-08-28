@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* App.css */
+pre {
+  background: #f5f5f5;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;   /* Horizontal scroll */
+  max-width: 100%;    /* Prevent overflow */
+}
+
+code {
+  font-family: "Fira Code", monospace;
+  font-size: 0.9rem;
+}
